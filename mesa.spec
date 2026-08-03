@@ -112,6 +112,11 @@ Source13:       https://static.crates.io/crates/syn/syn-%{rust_syn_ver}.crate
 Source14:       https://static.crates.io/crates/unicode-ident/unicode-ident-%{rust_unicode_ident_ver}.crate
 Source15:       https://static.crates.io/crates/rustc-hash/rustc-hash-%{rustc_hash_ver}.crate
 
+# Open Gaming Collective Patches
+Patch30:        https://raw.githubusercontent.com/OpenGamingCollective/mesa/refs/tags/%{ver}/limiter.patch
+Patch31:        https://raw.githubusercontent.com/OpenGamingCollective/mesa/refs/tags/%{ver}/radv-defaults.patch
+Patch32:        https://raw.githubusercontent.com/OpenGamingCollective/mesa/refs/tags/%{ver}/vram-overcommit.patch
+
 # Some dependencies are not available in CentOS, build them:
 Source100: 100-meson-source.inc
 Source101: 101-meson-prep.inc
